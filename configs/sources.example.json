@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "id": "security-rss-example",
+      "type": "rss",
+      "url": "https://www.cisa.gov/news.xml",
+      "category": "Security",
+      "location": "Global"
+    },
+    {
+      "id": "tech-rss-example",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "category": "Tech",
+      "location": "Global"
+    }
+  ],
+  "detection": {
+    "max_items_per_source": 30,
+    "min_risk_for_alert": "High",
+    "dedup_window_minutes": 720,
+    "watch_state_path": ".detection_state.json"
+  }
+}
+

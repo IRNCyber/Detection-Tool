@@ -1,0 +1,8 @@
+
+[search]
+google-api-python-client>=2.0
+
+[ui]
+streamlit>=1.33
+opencv-python>=4.8
+numpy>=1.23

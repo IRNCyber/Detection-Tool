@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "detection-tool"
+version = "0.1.0"
+description = "AI-powered Detection and Intelligence Engine"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "Detection-Tool" }]
+dependencies = []
+
+[project.optional-dependencies]
+ui = [
+  "streamlit>=1.33",
+  "opencv-python>=4.8",
+  "numpy>=1.23",
+]
+
+search = [
+  "google-api-python-client>=2.0",
+]
+
+[project.scripts]
+detection-tool = "detection_tool.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["detection_tool*"]
